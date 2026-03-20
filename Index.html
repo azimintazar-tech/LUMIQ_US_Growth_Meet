@@ -1,0 +1,1021 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;ASCEND NA 2025 | LUMIQ North America Expansion&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-dark: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-blue: #F36B1D;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-purple: #262626;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--glass: rgba(255, 255, 255, 0.03);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--glass-border: rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #e0e0e0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Plus Jakarta Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>scroll-behavior: smooth;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glow-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 0 0 20px rgba(0, 242, 255, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero-gradient {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle at 50% 50%, rgba(243, 107, 29, 0.15) 0%, transparent 70%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glass-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--glass);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid var(--glass-border);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glass-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: rgba(0, 242, 255, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid var(--accent-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--accent-blue);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} <span class="Apple-converted-space">   </span></p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Smooth Horizontal Scroll Utilities */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.no-scrollbar::-webkit-scrollbar { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.no-scrollbar {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>-ms-overflow-style: none;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>scrollbar-width: none;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>scroll-behavior: smooth;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.agenda-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (min-width: 1024px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.agenda-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.agenda-block {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.02);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.agenda-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-left: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 2px solid rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.agenda-item:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left-color: var(--accent-blue);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.site-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-top: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(to bottom, rgba(5, 7, 10, 0.95), rgba(5, 7, 10, 0.8));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid rgba(255, 255, 255, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 1px solid rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-left: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.client-tag {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 4px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #F2F2F2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.client-tag:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: rgba(255, 255, 255, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.product-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0, 242, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(0, 242, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--accent-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.persona-badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 9px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.persona-primary { background: rgba(0, 242, 255, 0.15); color: #F36B1D; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.persona-secondary { background: rgba(255, 255, 255, 0.05); color: #888; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Navigation Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="site-header px-6 md:px-12 flex flex-wrap justify-between items-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="text-2xl font-extrabold tracking-tighter text-white"&gt;LUMIQ&lt;span class="text-orange-400"&gt;.AI&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hidden lg:flex space-x-8 text-[11px] font-bold uppercase tracking-[0.2em] text-gray-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#about" class="hover:text-white transition-colors"&gt;About&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#clients" class="hover:text-white transition-colors"&gt;Clients&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#history" class="hover:text-white transition-colors"&gt;Journey&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#industry" class="hover:text-white transition-colors"&gt;Industry&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#offerings" class="hover:text-white transition-colors"&gt;Offerings&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#agenda" class="hover:text-white transition-colors"&gt;Agenda&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.lumiq.ai" target="_blank" class="px-4 py-2 border border-white/20 rounded-full text-[10px] font-bold uppercase tracking-widest text-white hover:bg-white hover:text-black transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>www.lumiq.ai</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">           </span>&lt;a href="https://www.lumiq.ai" target="_blank" class="px-4 py-2 border border-white/20 rounded-full text-[10px] font-bold uppercase tracking-widest text-white hover:bg-white hover:text-black transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>www.litecone.ai</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="relative min-h-screen flex flex-col justify-center items-center text-center px-4 hero-gradient pt-20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute inset-0 opacity-20 pointer-events-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute top-1/4 left-1/4 w-96 h-96 bg-black-600 rounded-full blur-[120px]"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-black-600 rounded-full blur-[120px]"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="z-10 max-w-5xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-White-400 font-bold tracking-[0.3em] uppercase mb-8 block"&gt;March 20–21, 2025 | New Jersey, USA&lt;/span&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mb-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-2xl md:text-3xl font-light text-white uppercase tracking-[0.2em] mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-#F36B1D-400 font-bold"&gt;NORTH AMERICA&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-7xl md:text-9xl font-extrabold text-white glow-text tracking-tighter leading-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>THE GROWTH&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-cyon-500"&gt;FRONTIER&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Forging the Future of Financial Services Intelligence. An Exclusive Advisor Conclave.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-12 flex space-x-4 justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#agenda" class="px-8 py-4 bg-white text-black rounded-full font-bold hover:scale-105 transition"&gt;View Full Agenda&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#about" class="px-8 py-4 border border-white/20 rounded-full font-bold hover:bg-white/5 transition"&gt;About LUMIQ&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- About LUMIQ.AI --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="about" class="py-24 px-6 bg-white/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6 uppercase tracking-tighter"&gt;About &lt;span class="text-orange-400"&gt;LUMIQ.AI&lt;/span&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-300 font-light leading-relaxed max-w-4xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>LUMIQ helps financial services enterprises unlock the full value of data through &lt;span class="text-white font-bold"&gt;Data Engineering, AI/ML, and Gen AI&lt;/span&gt;. Focused exclusively on Banking, Insurance, and Capital Markets, we bring together deep domain expertise, proven accelerators, and strong execution capabilities.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-3xl font-bold text-white mb-1"&gt;13+ Years&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-400 text-[10px] font-bold uppercase tracking-widest"&gt;Delivery Excellence&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-500 text-xs mt-2"&gt;100% Success Rate across complex FSI migrations and implementations.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-3xl font-bold text-white mb-1"&gt;500+ Years&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-400 text-[10px] font-bold uppercase tracking-widest"&gt;Combined FSI Experience&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-500 text-xs mt-2"&gt;Deep-rooted industry veterans steering the Data &amp; AI frontier.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-3xl font-bold text-white mb-1"&gt;60+&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-400 text-[10px] font-bold uppercase tracking-widest"&gt;Proprietary Frameworks&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-500 text-xs mt-2"&gt;Specialized accelerators (Pryzm, emPower) for FSI velocity.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card border-orange-400/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-3xl font-bold text-orange-400 mb-1"&gt;$13T+ AUM&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-white text-[10px] font-bold uppercase tracking-widest"&gt;Enterprise Trust&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-500 text-xs mt-2"&gt;Trusted by enterprises managing 13T+ AUM, $295B+ Sum Assured, and 168M+ Banking Customers&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;!-- HIGH VISIBILITY Enterprise Trust Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="trust" class="py-32 px-6 border-t border-white/5 bg-black overflow-hidden relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(243,107,29,0.05)_0%,transparent_60%)] pointer-events-none"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-24"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center justify-center gap-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="h-px w-16 bg-gradient-to-r from-transparent to-orange-500/50"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-orange-500 font-extrabold uppercase tracking-[0.5em] text-xs"&gt;Our Global Footprint&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="h-px w-16 bg-gradient-to-l from-transparent to-orange-500/50"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-6xl md:text-8xl font-black text-white mb-8 uppercase tracking-tighter leading-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Enterprise &lt;span class="text-orange-500"&gt;Trust&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-wrap justify-center gap-6 md:gap-10 max-w-6xl mx-auto px-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Highlighted Clients --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;BlackRock&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">               </span>&lt;div class="trust-tag"&gt;HDFC Bank&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Max Life&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;ICICI Prudential&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;HDFC Life&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Bajaj Allianz&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Voya Financial&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Kotak Mahindra&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;HDFC ERGO&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Axis Bank&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;IDFC First Bank&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Aditya Birla&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Canara Bank&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;UTI Mutual Fund&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Bharti AXA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;Uno Digital Bank&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="trust-tag"&gt;VIB Vietnam&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-24 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-500 text-sm uppercase tracking-widest font-bold"&gt;Partnering with the world's leading financial institutions&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- LUMIQ JOURNEY SECTION (Horizontal Scrollable) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="history" class="relative py-24 bg-[#020617] overflow-hidden border-t border-white/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute inset-0 pointer-events-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute top-0 right-0 w-[30%] h-[30%] bg-[#00D1FF]/5 blur-[120px] rounded-full"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute bottom-0 left-0 w-[30%] h-[30%] bg-[#F36B1D]/5 blur-[120px] rounded-full"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header class="relative z-20 px-6 md:px-12 mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="h-[2px] w-12 bg-gradient-to-r from-[#F36B1D] to-[#F36B1D]"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] uppercase tracking-[0.5em] font-extrabold text-[#F36B1D]"&gt;Evolutionary Path&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 class="text-5xl md:text-7xl font-black tracking-tighter text-white leading-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>LUMIQ Journey<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="max-w-2xl text-sm text-slate-400 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Charting the path from foundational analytics to Agentic AI leadership<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-white font-medium block mt-1"&gt;Critical pivot to Financial Services began in 2019, starting with Insurance. &lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="scrollTimeline('left')" class="p-4 rounded-xl border border-white/10 hover:border-[#F36B1D]/50 transition-all bg-white/5 group active:scale-95"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-6 h-6 text-slate-400 group-hover:text-[#F36B1D]" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="scrollTimeline('right')" class="p-4 rounded-xl border border-white/10 hover:border-[#F36B1D]/50 transition-all bg-white/5 group active:scale-95"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-6 h-6 text-slate-400 group-hover:text-[#F36B1D]" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="timelineContainer" class="overflow-x-auto no-scrollbar relative flex items-start px-6 md:px-12 pt-8 pb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute left-0 right-0 h-[1px] bg-slate-800 top-[110px] pointer-events-none"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex space-x-12 min-w-max"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2012-13 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-gradient-to-t from-slate-800 to-transparent"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2012-13&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 backdrop-blur-sm transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Foundations&lt;/h3&gt;L</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Crisp Analytics founded in 2012 &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Booked first revenue&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2017 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2017&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Early Global Entry &lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Started working with first American customer &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Delivered first streaming unsupervised learning-based load monitoring platform &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2019 - HIGHLIGHT --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[320px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-[#F36B1D]/30"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-[#F36B1D shadow-[0_0_10px_#F36B1D] group-hover:scale-125 transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-white"&gt;2019&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-[#F36B1D]/40 ring-1 ring-[#F36B1D]/20 shadow-[0_15px_40px_rgba(148,137,255,0.1)] bg-slate-900/60 backdrop-blur-md transition-all duration-300 group-hover:scale-[1.02] group-hover:shadow-[0_20px_50px_rgba(148,137,255,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Critical Pivot to FSI &lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;Acquired first FSI customer – HDFC Life&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;Started alignment with AWS &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;Delivered first data platform on cloud<span class="Apple-converted-space">  </span>&lt;/li&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3 font-bold text-white uppercase tracking-tighter"&gt;Launched the LUMIQ brand&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-6"&gt;&lt;span class="text-[10px] font-bold tracking-widest text-[#F36B1D] uppercase bg-[#F36B1D]/10 px-2.5 py-1 rounded"&gt;Strategic Shift&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2020 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2020&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Expansion into Banking &lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Started revenue stream from Banking &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Moved to Noida Sector 63 office &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Reached team size of 50 &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2021 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2021&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Scale &amp; Validation&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Raised seed round funding with Info Edge Ventures and Redstart Labs (15 Cr) &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Won AWS Specialty Partner of the Year&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-white/40"&gt;&lt;/span&gt;Acquired first customer in Capital Markets and billed first revenue &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2022 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2022&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Product &amp; Platform Momentum &lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Product journeys started — emPower, Pryzm, and emPower foundation &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Team crossed 100+&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Multiple AWS competencies achieved&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;BlackRock first invoice booked in the US&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Started building LiteCone&lt;/li&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2023 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2023&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Global Growth&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Raised Series A funding with Info Edge Ventures, Season 2 Ventures, and Redstart Labs (47 Cr) &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Expanded into the US and SEA markets &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;Won AWS AI/ML Consulting Partner Innovator Award&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;!-- 2024 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[300px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-slate-800"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-slate-700 group-hover:bg-[#F36B1D] transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-slate-600 group-hover:text-white transition-colors duration-300"&gt;2024&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-white/5 bg-slate-900/40 transition-all duration-300 group-hover:border-white/20 group-hover:bg-slate-900/60 group-hover:-translate-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-white mb-4 uppercase"&gt;Gen AI Acceleration&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;First in APJ to win GenAI in FSI with AWS &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-slate-600"&gt;&lt;/span&gt;ARIS Health Claims Adjudicator POC started with leading insurers&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2025 - HIGHLIGHT --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-[320px] flex flex-col group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative mb-12 flex flex-col items-start pl-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-0 bottom-full w-[2px] h-12 bg-[#F36B1D]/30"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute left-[-5px] top-[-5px] w-3 h-3 rounded-full bg-[#F36B1D] shadow-[0_0_15px_#F36B1D] group-hover:scale-125 transition-all duration-300"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-3xl font-black tracking-tighter text-white"&gt;2025&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 p-6 rounded-2xl border border-orange-400/40 bg-orangr-400/10 backdrop-blur-md ring-1 ring-cyan-400/20 transition-all duration-300 group-hover:scale-[1.02] group-hover:shadow-[0_20px_50px_rgba(0,242,255,0.1)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg text-orange-400 mb-4 uppercase"&gt;Agentic AI Breakthrough&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4 text-xs text-slate-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3 font-bold"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;LiteCone public launch at AI Conclave Bangalore &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;First customer acquisition and implementation for LEO — The Agentic Life Insurance Underwriter &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;li class="flex items-start gap-3 font-bold"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;Strategic GenAI agreement with AWS — first in APJ&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;&lt;span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 bg-[#F36B1D]"&gt;&lt;/span&gt;Won Innovative Technology Implementation of the Year for LiteCone&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Overview &amp; Vision --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="overview" class="py-24 px-6 max-w-7xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid md:grid-cols-2 gap-16 items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-4xl font-bold text-white mb-8"&gt;Strategic Horizon&lt;br&gt;&lt;span class="text-orange-400 text-2xl font-medium"&gt;Why North America Matters&lt;/span&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-6 text-gray-400 text-lg leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;North America represents the world's most complex and data-rich Financial Services ecosystem. For LUMIQ, this expansion isn't just about growth—it's about &lt;span class="text-white font-semibold"&gt;Leadership&lt;/span&gt;. By embedding our Agentic AI solutions in the heart of the global financial market, we aim to redefine how institutions process risk, engage customers, and ensure compliance.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="glass-card p-10 relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl font-bold text-white mb-4"&gt;Expected Outcomes&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-orange-400 mr-3"&gt;▹&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Unified GTM Roadmap for the NA Territory&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-orange-400 mr-3"&gt;▹&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Prioritized Target Account Framework (FSI Focus)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-orange-400 mr-3"&gt;▹&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Operationalized Advisor Co-Sell Model&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;!-- Offerings Section (Updated to 2 Sections) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="offerings" class="py-24 bg-black/40"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-6 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-5xl font-bold text-white mb-4 uppercase tracking-tighter"&gt;Offerings&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-wrap justify-center mb-12 gap-4" id="offeringTabs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="switchTab('litecone')" class="tab-btn px-8 py-3 text-lg font-bold transition-all border-b-2 border-transparent hover:text-cyan-400" id="btn-litecone"&gt;LITECONE&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="switchTab('traditional')" class="tab-btn px-8 py-3 text-lg font-bold transition-all border-b-2 border-transparent hover:text-cyan-400" id="btn-traditional"&gt;TRADITIONAL AI &amp; DATA&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- LiteCone Content - Left Aligned Layout --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="litecone" class="tab-content grid md:grid-cols-2 lg:grid-cols-3 gap-6"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- LEO --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8 flex flex-col text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="product-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-black text-white mb-1"&gt;LEO&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-white-400 uppercase tracking-widest mb-4"&gt;The Life Insurance Underwriter&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                     </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-4"&gt;#LifeInsurance&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-400 mb-6 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>End-to-end medical and financial risk assessment for life insurance with fully explainable decisioning engines.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs text-gray-300 mb-8 border-l border-cyan-400/20 pl-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Medical &amp; Financial Risk Assessor&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;End-to-End Underwriting Decisioning&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Audit-Ready Evidence Generation&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="pt-6 border-t border-white/5 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-primary"&gt;Primary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-white font-semibold"&gt;Head of Underwriting / CUO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-secondary"&gt;Secondary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-gray-500"&gt;COO • Head of New Business • CDO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ARIS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8 flex flex-col text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="product-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-black text-white mb-1"&gt;ARIS&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-white-400 uppercase tracking-widest mb-4"&gt;The Health Claims Manager&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-4"&gt;#HealthInsurance&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-400 mb-6 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>End-to-end claims adjudication across technical, medical, and financial decisioning for health insurance.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs text-gray-300 mb-8 border-l border-cyan-400/20 pl-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Claims Adjudication Engine&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Medical &amp; Financial Validator&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Fraud &amp; Exception Detection&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="pt-6 border-t border-white/5 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-primary"&gt;Primary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-white font-semibold"&gt;Head of Claims / Claims VP&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-secondary"&gt;Secondary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-gray-500"&gt;COO • Head of Claims Ops • CDO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ALEX --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8 flex flex-col text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="product-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4-4m-4 4l4 4" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-black text-white mb-1"&gt;ALEX&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-white-400 uppercase tracking-widest mb-4"&gt;The Credit Underwriter&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-4"&gt;#Banks&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-400 mb-6 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Specialized credit underwriting for home loans, business loans, and complex non-individual journeys.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs text-gray-300 mb-8 border-l border-cyan-400/20 pl-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Credit Risk Assessment&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Financial Document Validation&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Credit Note Generation&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="pt-6 border-t border-white/5 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-primary"&gt;Primary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-white font-semibold"&gt;Chief Credit Officer&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-secondary"&gt;Secondary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-gray-500"&gt;Head of Lending • CRO • COO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- AURA --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8 flex flex-col text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="product-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-black text-white mb-1"&gt;AURA&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-white-400 uppercase tracking-widest mb-4"&gt;Intake and Submission Agent.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-4"&gt;#Insurance #Banking #capital markets #Fintech #Payments #Wallets&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-400 mb-6 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Agentic AI for intake and submission across document-heavy workflows like CASA and KYC.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs text-gray-300 mb-8 border-l border-cyan-400/20 pl-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;CASA &amp; Loan Origination&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Extraction &amp; Tagging&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Automated Cross-Validation&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Workflows eg. CASA, KYC, KYM &lt;/li&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="pt-6 border-t border-white/5 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-primary"&gt;Primary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-white font-semibold"&gt;Head of Operations&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-secondary"&gt;Secondary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-gray-500"&gt;COO • Onboarding Lead • CDO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ERIC --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8 flex flex-col text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="product-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-black text-white mb-1"&gt;ERIC&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-white-400 uppercase tracking-widest mb-4"&gt;The Health Underwriter&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-4"&gt;#HealthInsurance&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-400 mb-6 font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Precision health underwriting interpreting complex medical data and lab reports.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs text-gray-300 mb-8 border-l border-cyan-400/20 pl-4 flex-grow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Medical Report Interpreter&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Health Risk Evaluator&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;Decision Support Engine&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="pt-6 border-t border-white/5 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-primary"&gt;Primary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-white font-semibold"&gt;Medical Head / Underwriting Lead&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="persona-badge persona-secondary"&gt;Secondary Buyer&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-gray-500"&gt;COO • New Business Head&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Traditional AI &amp; Data Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="traditional" class="tab-content hidden space-y-20 text-left"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ROW 1: THE FOUR HORIZONTAL SOLUTIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Sales &amp; Distribution --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-8 border-orange/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold text-orange-400 mb-1"&gt;Sales &amp; Distribution&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-gray-500 font-bold uppercase mb-4 tracking-wider"&gt;#Insurance #Banking #Capital Market&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Agent Productivity and Nudges&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;RM Assistant&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Customer Service &amp; NBO --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-8 border-orange/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold text-orange-400 mb-1"&gt;Customer Service &amp; NBO&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-gray-500 font-bold uppercase mb-4 tracking-wider"&gt;#Insurance #CapitalMarkets #Banking&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Endorsement Processing&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Agentic Conversations&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Persistency &amp; Retention Campaigns&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Agentic Customer Support&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Customer DNA &amp; Next Best Offer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-8 border-orange/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold text-orange-400 mb-1"&gt;Customer DNA &amp; Next Best Offer&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-gray-500 font-bold uppercase mb-4 tracking-wider"&gt;#Insurance #CapitalMarkets #Banking&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Recommendations&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Offer Generation – Cross Sell and UpSell&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Customer 360°&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[15px] text-gray-300 font-light leading-snug"&gt;&lt;span class="glow-dot"&gt;&lt;/span&gt;Real Time intervention and campaigns&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- AI &amp; Data Foundation --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-8 bg-orange-500/[0.03] border-orange-500/20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-black text-orange-500 mb-1 uppercase tracking-tighter"&gt;AI &amp; Data Foundation&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-gray-500 font-bold uppercase mb-4 tracking-wider"&gt;#Insurance #CapitalMarkets #Banking&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;AI driven legacy Modernization and Warehouse Migration&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;Agentic AI Platform&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;AIOps, MLOps, FinOps, DaaS&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;Enterprise Reporting&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;Enterprise Knowledge Base&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="text-[14px] text-gray-200 font-light"&gt;Data Observability&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- ROW 2: THE THREE HORIZONTAL OPERATIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- BankingOps --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-10 border-white/5 hover:bg-white/[0.01]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center gap-3 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="w-1.5 h-6 bg-orange-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="text-2xl font-black text-white uppercase tracking-tight"&gt;BankingOps&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-5 text-[16px] text-gray-300 font-light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Income and Financial Analysis&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Negative News Search&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Collection Analytics&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Merchant Offer Lifecycle Management&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- InsuranceOps --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-10 border-white/5 hover:bg-white/[0.01]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center gap-3 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="w-1.5 h-6 bg-white/20"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="text-2xl font-black text-white uppercase tracking-tight"&gt;InsuranceOps&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-5 text-[16px] text-gray-300 font-light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Income and Financial Analysis&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Negative News Search&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Endorsement Processing&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- CapitalMarketOps --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="glass-card p-10 border-white/5 hover:bg-white/[0.01]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center gap-3 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="w-1.5 h-6 bg-white/20"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="text-2xl font-black text-white uppercase tracking-tight"&gt;CapitalMarketOps&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-5 text-[16px] text-gray-300 font-light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Reference Data &amp; Market Feed&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Distributor 360°&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Brokerage/Incentive Modernization&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- STRATEGIC PARTNERS SECTION (Enhanced) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="partners" class="relative py-24 px-6 border-t border-white/5 overflow-hidden bg-black/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Background accents --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[800px] h-[300px] bg-[#F36B1D]/5 blur-[120px] rounded-full pointer-events-none"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-[1200px] mx-auto relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center justify-center gap-3 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="h-[1px] w-8 bg-gradient-to-r from-transparent to-[#F36B1D]"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-[10px] uppercase tracking-[0.5em] font-extrabold text-[#F36B1D]"&gt;Ecosystem&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="h-[1px] w-8 bg-gradient-to-l from-transparent to-[#F36B1D]"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tight mb-4"&gt;Strategic &lt;span class="text-[#F36B1D]"&gt;Partners&lt;/span&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-400 text-lg max-w-2xl mx-auto font-light leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Powering the financial intelligence ecosystem with industry-leading cloud and data infrastructure.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Main Tech Partners Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-12"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- AWS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="group relative flex items-center justify-center h-32 rounded-2xl border border-white/5 bg-white/5 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-[#FF9900]/40 hover:bg-[#FF9900]/5 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(255,153,0,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-br from-[#FF9900]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="relative z-10 text-xl font-black tracking-widest text-gray-500 group-hover:text-[#FF9900] transition-colors duration-500 uppercase"&gt;AWS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Databricks --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="group relative flex items-center justify-center h-32 rounded-2xl border border-white/5 bg-white/5 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-[#FF3621]/40 hover:bg-[#FF3621]/5 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(255,54,33,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-br from-[#FF3621]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="relative z-10 text-xl font-black tracking-widest text-gray-500 group-hover:text-[#FF3621] transition-colors duration-500 uppercase"&gt;Databricks&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Snowflake --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="group relative flex items-center justify-center h-32 rounded-2xl border border-white/5 bg-white/5 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-[#29B5E8]/40 hover:bg-[#29B5E8]/5 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(41,181,232,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-br from-[#29B5E8]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="relative z-10 text-xl font-black tracking-widest text-gray-500 group-hover:text-[#29B5E8] transition-colors duration-500 uppercase"&gt;Snowflake&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Google Cloud --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="group relative flex items-center justify-center h-32 rounded-2xl border border-white/5 bg-white/5 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-[#4285F4]/40 hover:bg-[#4285F4]/5 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(66,133,244,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-br from-[#4285F4]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="relative z-10 text-[15px] font-black tracking-widest text-gray-500 group-hover:text-[#4285F4] transition-colors duration-500 text-center leading-tight uppercase"&gt;Google&lt;br&gt;Cloud&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Microsoft Azure --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="group relative flex items-center justify-center h-32 rounded-2xl border border-white/5 bg-white/5 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-[#0089D6]/40 hover:bg-[#0089D6]/5 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(0,137,214,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 bg-gradient-to-br from-[#0089D6]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="relative z-10 text-[15px] font-black tracking-widest text-gray-500 group-hover:text-[#0089D6] transition-colors duration-500 text-center leading-tight uppercase"&gt;Microsoft&lt;br&gt;Azure&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Leadership Section Redesigned --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="leadership" class="py-32 px-6 bg-black border-t border-white/5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="max-w-2xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-3 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="h-[1px] w-12 bg-orange-500"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] font-black uppercase tracking-[0.4em] text-orange-500"&gt;Executive Council&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 class="text-5xl md:text-6xl font-black text-white uppercase tracking-tighter"&gt;Leadership &amp; &lt;br&gt;&lt;span class="text-orange-400"&gt;Domain Expertise&lt;/span&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-right hidden md:block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-500 text-sm font-bold uppercase tracking-widest leading-tight"&gt;Built by FSI Experts&lt;br&gt;For FSI Transformation&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Shoaib --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="leader-box group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6 opacity-40 group-hover:opacity-100 transition-opacity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-orange-400 transition-colors"&gt;Shoaib Mohammad&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-500/80 text-[11px] font-black uppercase tracking-[0.2em] mb-4"&gt;Founder &amp; CEO&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-[1px] w-full bg-white/5 mb-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Vaibhav --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="leader-box group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6 opacity-40 group-hover:opacity-100 transition-opacity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.364-6.364l-.707-.707M6.364 18.364l-.707.707M18.364 18.364l-.707.707M12 21v1m-7-9A7 7 0 1119 12a7 7 0 01-7 7z" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-orange-400 transition-colors"&gt;Vaibhav Dobriyal&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-500/80 text-[11px] font-black uppercase tracking-[0.2em] mb-4"&gt;Co-founder &amp; CPO&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-[1px] w-full bg-white/5 mb-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Kamaljeet --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="leader-box group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6 opacity-40 group-hover:opacity-100 transition-opacity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-orange-400 transition-colors"&gt;Kamaljeet Singh&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-500/80 text-[11px] font-black uppercase tracking-[0.2em] mb-4"&gt;Head of Technology&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-[1px] w-full bg-white/5 mb-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Manish --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="leader-box group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6 opacity-40 group-hover:opacity-100 transition-opacity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-orange-400 transition-colors"&gt;Manish Bajaj&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-500/80 text-[11px] font-black uppercase tracking-[0.2em] mb-4"&gt;Regional Sales Head - India &amp; MENA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-[1px] w-full bg-white/5 mb-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Mayur --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="leader-box group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6 opacity-40 group-hover:opacity-100 transition-opacity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-orange-400 transition-colors"&gt;Mayur Sankhe&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-orange-500/80 text-[11px] font-black uppercase tracking-[0.2em] mb-4"&gt;Head-New Business Development (India)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="h-[1px] w-full bg-white/5 mb-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Agenda Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="agenda" class="py-24 bg-zinc-950/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-5xl font-bold text-white mb-20 text-center uppercase tracking-tighter"&gt;Event &lt;span class="text-orange-400"&gt;Agenda&lt;/span&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="agenda-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="agenda-block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-orange-500 text-black font-bold px-4 py-1 rounded-full text-xs uppercase mb-4 inline-block"&gt;Thursday, March 20&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-4xl font-extrabold text-white"&gt;Dinner &amp; &lt;span class="text-orange-400"&gt;Social&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="agenda-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="text-orange-400 font-bold text-sm mb-1 uppercase tracking-widest"&gt;6:30 PM&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h4 class="text-white font-bold text-lg"&gt;Arrivals &amp; Welcome&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="agenda-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="text-orange-400 font-bold text-sm mb-1 uppercase tracking-widest"&gt;7:30 PM&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h4 class="text-white font-bold text-lg"&gt;LUMIQ — The Story&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Day 2 Detailed --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center space-x-4 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-4xl font-black text-white opacity-20"&gt;02&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-2xl font-bold text-white uppercase tracking-widest"&gt;Day Two: Deep Dive&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-xs text-porange-400 font-bold border border-orange-400/30 px-3 py-1 rounded-full uppercase"&gt;March 21&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-16"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Session 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="md:w-3/4 agenda-v-line pl-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="timeline-dot"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h4 class="text-xl font-bold text-white mb-4"&gt;LUMIQ.AI Deep-Dive&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-sm text-gray-400 mb-4 leading-relaxed"&gt;Overview of core AI &amp; Data capabilities, platform walkthrough, and vertical focus.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="bg-white/5 p-4 rounded-xl border border-white/10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-[10px] font-bold text-orange-400 uppercase mb-2"&gt;Industry Context &amp; Market Opportunity  &lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;ul class="text-[11px] text-gray-500 space-y-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;• US BFSI Market Landscape&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;• Target Segments (Banking, Capital Markets, etc.) &lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Session 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                     </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="md:w-3/4 agenda-v-line pl-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="timeline-dot"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h4 class="text-xl font-bold text-white mb-4"&gt;Industry Use Cases &amp; Demos&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-sm text-gray-400 mb-6"&gt;A focused walkthrough of real-world applications across Financial Services — highlighting use cases, business impact, and transformation journeys<span class="Apple-converted-space"> </span></p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="grid grid-cols-1 sm:grid-cols-3 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="border border-white/10 p-4 rounded-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-[10px] font-bold text-white uppercase mb-2"&gt;Insurance&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-xs text-gray-400"&gt;LEO · ARIS · ERIC&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="border border-white/10 p-4 rounded-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-[10px] font-bold text-white uppercase mb-2"&gt;Banking&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-xs text-gray-400"&gt;ALEX · AURA&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="border border-cyan-400/30 bg-orange-400/5 p-4 rounded-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-[10px] font-bold text-cyan-400 uppercase mb-2"&gt;Capital Markets&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-xs text-white"&gt;BlackRock Use Case&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-xs text-white"&gt;Stock Research Agent&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="py-12 border-t border-white/5 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="text-3xl font-extrabold text-white mb-4 uppercase"&gt;LUMIQ&lt;span class="text-orange-400"&gt;.AI&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex justify-center space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.lumiq.ai" target="_blank" class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors"&gt;lumiq.ai&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-gray-800"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.litecone.ai" target="_blank" class="text-xs font-bold uppercase tracking-widest text-orange-400 hover:text-white transition-colors"&gt;litecone.ai&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Tab switching logic</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function switchTab(tabId) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-content').forEach(content =&gt; content.classList.add('hidden'));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(tabId).classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-btn').forEach(btn =&gt; btn.classList.remove('tab-active'));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('btn-' + tabId).classList.add('tab-active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Horizontal timeline scroll logic</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function scrollTimeline(direction) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('timelineContainer');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const scrollAmount = 400; // Amount to scroll per click</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (direction === 'left') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>container.scrollBy({ left: scrollAmount, behavior: 'smooth' });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize state</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.onload = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>switchTab('litecone');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
